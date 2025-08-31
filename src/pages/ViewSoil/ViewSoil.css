@@ -1,0 +1,63 @@
+.view-products-page {
+  padding: 10px 30px;
+  text-align: center;
+  background: #f9f9f9;
+  min-height: 100vh;
+}
+
+.view-products-page h2 {
+  font-size: 2rem;
+  color: #d32f2f;
+  margin-bottom: 30px;
+}
+
+.product-list {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 25px;
+}
+
+.no-products {
+  font-size: 1.2rem;
+  color: #999;
+}
+
+.view-soil-page {
+  padding: 20px;
+  text-align: center;
+}
+
+.soil-list {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 20px;
+  margin-top: 20px;
+}
+
+.soil-card {
+  background: #fff;
+  border-radius: 12px;
+  padding: 15px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  transition: 0.3s;
+}
+
+.soil-card:hover {
+  transform: translateY(-5px);
+}
+
+.soil-img {
+  width: 100%;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.distributor-info {
+  margin-top: 10px;
+  padding: 10px;
+  background: #f8f9fa;
+  border-radius: 8px;
+  text-align: left;
+}

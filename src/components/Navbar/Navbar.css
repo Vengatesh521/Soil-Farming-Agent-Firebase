@@ -1,0 +1,123 @@
+.navbar {
+  background: linear-gradient(90deg, #522518, #e91e63);
+  padding: 0 25px;
+  height: 65px;
+  width: 96%;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+  color: white;
+}
+
+.navbar-left {
+  font-size: 1.4rem;
+  font-weight: bold;
+  cursor: pointer;
+  color: #fff;
+  transition: 0.3s ease-in-out;
+}
+.navbar-left:hover {
+  transform: scale(1.05);
+  text-shadow: 0 0 5px #ffd1dc;
+}
+
+/* Right Side Links */
+.navbar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+  flex-wrap: wrap;
+}
+
+/* Hide on small screens until hamburger clicked */
+@media (max-width: 768px) {
+  .navbar-right {
+    position: absolute;
+    top: 65px;
+    left: 0;
+    right: 0;
+    background: linear-gradient(90deg, #ff5722, #e91e63);
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 15px 20px;
+    gap: 12px;
+    display: none;
+  }
+  .navbar-right.open {
+    display: flex;
+  }
+}
+
+/* Username */
+.username {
+  font-weight: 600;
+  color: #fff;
+  text-shadow: 0 0 3px rgba(0, 0, 0, 0.2);
+  font-size: 1rem;
+}
+.username.clickable {
+  cursor: pointer;
+  transition: 0.2s;
+}
+.username.clickable:hover {
+  text-decoration: underline;
+  color: #ffd54f;
+}
+
+/* Buttons */
+.logout-button,
+.login,
+.register {
+  padding: 7px 16px;
+  border: none;
+  border-radius: 25px;
+  cursor: pointer;
+  font-weight: bold;
+  background-color: #fff;
+  color: #e91e63;
+  transition: all 0.3s ease-in-out;
+  font-size: 0.9rem;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.1);
+}
+.logout-button:hover,
+.login:hover,
+.register:hover {
+  background-color: #fce4ec;
+  color: #c2185b;
+  transform: scale(1.05);
+}
+
+/* Hamburger Menu */
+.hamburger {
+  display: none;
+  flex-direction: column;
+  cursor: pointer;
+  gap: 5px;
+}
+.hamburger span {
+  width: 25px;
+  height: 3px;
+  background: white;
+  border-radius: 2px;
+  transition: 0.3s;
+}
+.hamburger.active span:nth-child(1) {
+  transform: rotate(45deg) translateY(8px);
+}
+.hamburger.active span:nth-child(2) {
+  opacity: 0;
+}
+.hamburger.active span:nth-child(3) {
+  transform: rotate(-45deg) translateY(-8px);
+}
+
+/* Show Hamburger only on small screens */
+@media (max-width: 768px) {
+  .hamburger {
+    display: flex;
+  }
+}
